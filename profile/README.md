@@ -23,7 +23,7 @@ while working through a course. Each course is available in English and German.
 |---|---|
 | [`kubedrill`](https://github.com/itdrills/kubedrill) | Local Kubernetes simulator: practice `kubectl` and troubleshooting without a cluster |
 
-## Course repositories (37)
+## Course repositories (38)
 
 ### Kubernetes
 
@@ -60,6 +60,7 @@ while working through a course. Each course is available in English and German.
 
 | Course | Repository | What you practice |
 |---|---|---|
+| [Compliance engineering: CRA and AI Act on Kubernetes hands-on](https://itdrills.com/books/kubernetes-compliance) | [`kubernetes-compliance-zum-anfassen`](https://github.com/itdrills/kubernetes-compliance-zum-anfassen) | Implement the obligations of the Cyber Resilience Act and the EU AI Act yourself – as the manufacturer of your own product with an AI feature on Kubernetes. SBOMs with Syft, rating vulnerabilities with Grype and Trivy, proving with VEX what does not affect you, signed security updates, coordinated disclosure with CSAF and reporting an exploited vulnerability within 24 and 72 hours; for the AI Act logs, human oversight with a stop button, a test bench against prompt injection and discrimination, and the technical documentation. No legal advice. |
 | [Keycloak hands-on](https://itdrills.com/books/keycloak) | [`keycloak-zum-anfassen`](https://github.com/itdrills/keycloak-zum-anfassen) | The notes app gets a login – Keycloak 26 with Postgres, roles and groups, OIDC and tokens by hand, oauth2-proxy in front of the web UI and an API that verifies tokens itself. Users from OpenLDAP and Active Directory, MFA and passkeys, custom flows, brokering, SAML and a theme, two instances behind TLS, export and upgrade, Terraform and the Keycloak operator on Kubernetes. |
 | [OpenBao secrets hands-on](https://itdrills.com/books/openbao-secrets) | [`openbao-secrets-zum-anfassen`](https://github.com/itdrills/openbao-secrets-zum-anfassen) | Workloads, pipelines and applications get their secrets from OpenBao – no password in Git, images or build logs. Trained with kind and OpenBao on your laptop. |
 | [Renovate hands-on](https://itdrills.com/books/renovate) | [`renovate-zum-anfassen`](https://github.com/itdrills/renovate-zum-anfassen) | From the first onboarding PR through groups, schedules and automerge to running Renovate as a CronJob with org presets and supply-chain guardrails. Trained with Forgejo and the Renovate CLI on your laptop. |
