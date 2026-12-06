@@ -71,6 +71,7 @@ while working through a course. Each course is available in English and German.
 |---|---|---|
 | [LLM platforms hands-on](https://itdrills.com/books/llm-plattformen) | [`llm-plattformen-zum-anfassen`](https://github.com/itdrills/llm-plattformen-zum-anfassen) | Run, observe, secure and deliver Mistral models on Linux and Kubernetes at customer sites – trained in your own lab. |
 | [LLMs on Kubernetes hands-on](https://itdrills.com/books/llms-auf-kubernetes) | [`llms-auf-kubernetes-zum-anfassen`](https://github.com/itdrills/llms-auf-kubernetes-zum-anfassen) | From kind on your laptop to RKE2 with GPUs on Proxmox – run vLLM, LiteLLM, Open WebUI and code assistants yourself. |
+| [Vector database engineering on Kubernetes](https://itdrills.com/books/vektordatenbanken-kubernetes) | [`vektordatenbanken-kubernetes-zum-anfassen`](https://github.com/itdrills/vektordatenbanken-kubernetes-zum-anfassen) | Run vector databases instead of building AI apps – Qdrant on k3s and Longhorn with shards, replicas and Raft, real node failures and network partitions, latency and recall measured with glove-100, capacity and OOM, TLS, API keys and JWT, Prometheus alerts, snapshots to S3 and restore, then the same data in pgvector and Milvus for comparison, GitOps with Argo CD and a final incident case. |
 
 ### Fundamentals
 
