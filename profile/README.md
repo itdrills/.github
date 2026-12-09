@@ -23,7 +23,7 @@ while working through a course. Each course is available in English and German.
 |---|---|
 | [`kubedrill`](https://github.com/itdrills/kubedrill) | Local Kubernetes simulator: practice `kubectl` and troubleshooting without a cluster |
 
-## Course repositories (38)
+## Course repositories (39)
 
 ### Kubernetes
 
@@ -55,6 +55,7 @@ while working through a course. Each course is available in English and German.
 | [CKS hands-on](https://itdrills.com/books/cks) | [`cks-zum-anfassen`](https://github.com/itdrills/cks-zum-anfassen) | Three VMs, a kubeadm cluster with Cilium and a real upgrade – network policies, CIS benchmark, TLS and binary checks, RBAC, API server and kubelet hardening, AppArmor, seccomp, Pod Security, encrypted Secrets, gVisor, WireGuard, Trivy, SBOMs, cosign, audit logs, Falco and Tetragon, a competition on an insecure cluster and a timed practice exam. |
 | [CNPE hands-on](https://itdrills.com/books/cnpe) | [`cnpe-zum-anfassen`](https://github.com/itdrills/cnpe-zum-anfassen) | Three VMs, a kubeadm cluster and an internal platform like in a company – tenants with quotas, RBAC and network policies, Argo CD with projects, ApplicationSets and promotion by pull request, Argo Rollouts with analysis, a Tekton pipeline, your own CRDs and Crossplane databases as self-service, Kyverno CEL policies, Prometheus, alerts and OpenCost, a signed supply chain with Trivy, SBOM and cosign, mTLS with Linkerd, a competition on a broken platform and a timed practice exam. |
 | [MCPA hands-on](https://itdrills.com/books/mcpa) | [`mcpa-zum-anfassen`](https://github.com/itdrills/mcpa-zum-anfassen) | Three VMs and a local model with Ollama, no API keys – your own MCP servers with the Python SDK, JSON-RPC messages by hand over stdio and Streamable HTTP, your own host with consent, resources, prompts, subscriptions and multi round-trip requests, tool poisoning and rug pulls, OAuth 2.1 with Keycloak, an audit log and OpenTelemetry, a gateway on k3s, a private registry, MCP Apps and a practice exam. |
+| [NCA-AIIO hands-on](https://itdrills.com/coming-soon/nca-aiio) (in progress) | [`nca-aiio-zum-anfassen`](https://github.com/itdrills/nca-aiio-zum-anfassen) | Two VMs and no GPU of your own – read CPUs, PCI devices and networks, work out power, cooling and memory sizing from data sheets, RDMA with Soft-RoCE, a BMC emulator with Redfish and IPMI, Slurm with GPUs as generic resources, and NVIDIA's GPU Operator and DCGM exporter on simulated GPUs, plus a timed practice exam. |
 
 ### Security
 
